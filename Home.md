@@ -18,7 +18,7 @@ here's a quote:
 
 [deepakpandita571@gmail.com](mailto:deepakpandita571@gmail.com)
 
-<h2> Do you like this song </h2>
+<h2> Ahh, here's one of my fav. songs. Do give it a try </h2>
 
 <div align="left"> 
 	<a href="https://www.youtube.com/watch?v=RGY2gGafiGM"> 
