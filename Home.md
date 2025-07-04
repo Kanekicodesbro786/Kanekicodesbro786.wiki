@@ -26,5 +26,5 @@ here's a quote:
 	</a> 
 </div>
 
-<h3> Do let me know by sending me a message </h3>
+<H3> Peace Out baby! </h3>
 
