@@ -26,6 +26,6 @@ here's a quote:
 
 <div align="left"> 
 	<a href="https://www.youtube.com/watch?v=RGY2gGafiGM"> 
-		<img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;"> 
+		<img src="https://img.youtube.com/vi/RGY2gGafiGM/0.jpg" style="width:100%;"> 
 	</a> 
 </div>
