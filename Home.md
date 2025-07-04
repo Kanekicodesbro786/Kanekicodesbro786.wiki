@@ -1,3 +1,8 @@
+# Table of Contents
+1. [Introduction](#hello-there-its-my-first-time-using-github)
+2. [Contact me](#wanna-contact-me-click-on-the-mail-id)
+3. [Opinion on image](#-do-you-like-this-image-)
+
 **Welcome to the Kaneki-Sample-1 wiki!**
 
 ## Hello there, it's my first time using [GitHub](https://github.com/).
@@ -18,3 +23,4 @@ here's a quote:
 ![Screenshot_19-6-2025_165932_music youtube com](https://github.com/user-attachments/assets/6fff8fa6-608f-4c8b-b594-a24d1aed0a69)
 
 <h3> Yes Or No </h3>
+
