@@ -9,6 +9,6 @@
 here's a quote:
 > What you seek is seeking you.
 
-### Wanna contact me here's my mail id:
+### Wanna contact me click on the mail id:
 
 [deepakpandita571@gmail.com](mailto:deepakpandita571@gmail.com)
