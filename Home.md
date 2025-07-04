@@ -6,5 +6,6 @@
 ---|---|---|---|---|
 | 1. | Kaneki | Writer | Gurugram | loves eating Ramen|
 
->this is a quote right here
+here's a quote:
+> What you seek is seeking you.
 
